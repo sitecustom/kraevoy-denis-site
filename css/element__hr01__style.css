@@ -1,0 +1,1 @@
+[data-e-id=hr01] hr{width:var(--hrWidth,100%);height:var(--hrHeight,2px);background:var(--hrBg,currentColor);opacity:var(--hrOpacity,1);min-width:10px;border:none;margin:0}[data-e-id=hr01].element-item--explicit-sizing hr{width:100%;min-width:0}[data-e-id=hr01].fill-space .element-content{align-items:flex-end}
